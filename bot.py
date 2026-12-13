@@ -5,7 +5,7 @@ from flask import Flask
 import threading
 import os
 
-BOT_TOKEN = "ВСТАВЬ_СВОЙ_НОВЫЙ_ТОКЕН_БОТА"
+BOT_TOKEN = "9215801403:AAFIlmBwBp9YWSs8ZNWzxrkCGVZsmEUj_3E"
 ADMIN_ID = 7780415957
 
 user_gh = "nevot1x1999"
